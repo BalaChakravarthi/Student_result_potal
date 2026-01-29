@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result Portal</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+</head>
+
+<body class="d-flex justify-content-center align-items-center" style="height:100vh;">
+
+<div class="card shadow p-4" style="width: 400px;">
+    <h3 class="text-center mb-3">Check Your Result</h3>
+
+    <form method="POST" action="/fetch">
+
+        <label class="mb-1">Enter Register Number</label>
+        <input type="text" name="reg" class="form-control mb-3" placeholder="Example: 101" required>
+
+        <button class="btn btn-primary w-100">Fetch Result</button>
+
+    </form>
+</div>
+
+</body>
+</html>
